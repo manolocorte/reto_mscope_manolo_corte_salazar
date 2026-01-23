@@ -89,7 +89,6 @@ reto_mscope_manolo_corte_salazar/
 | **Base de Datos** | RDS PostgreSQL Multi-AZ | RLS para multi-tenancy, alta disponibilidad |
 | **Identidad** | Cognito (o Keycloak) | JWT con tenant_id, integración RLS |
 | **ML Inference** | Lambda ARM + ONNX | Serverless, escalado automático |
-| **Vector Search** | OpenSearch | Búsqueda semántica de embeddings |
 | **ETL** | AWS Glue | PySpark serverless, escalado automático |
 | **Logs** | CloudWatch + S3 | 30 días activo, 7 años archivo glaciar |
 | **CI/CD** | CodePipeline + CodeBuild | Blue/Green integrado, approval gates |

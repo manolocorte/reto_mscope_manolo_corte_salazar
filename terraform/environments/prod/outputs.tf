@@ -54,12 +54,6 @@ output "models_bucket" {
   value       = aws_s3_bucket.models.id
 }
 
-output "opensearch_endpoint" {
-  description = "OpenSearch domain endpoint"
-  value       = module.opensearch.endpoint
-  sensitive   = true
-}
-
 output "active_deployment" {
   description = "Currently active deployment (blue or green)"
   value       = var.active_deployment

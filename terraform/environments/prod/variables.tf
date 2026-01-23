@@ -76,18 +76,6 @@ variable "rds_multi_az" {
   default     = true
 }
 
-variable "opensearch_instance_type" {
-  description = "OpenSearch instance type"
-  type        = string
-  default     = "t3.small.search"
-}
-
-variable "opensearch_instance_count" {
-  description = "Number of OpenSearch instances"
-  type        = number
-  default     = 1
-}
-
 variable "ecr_image_tag" {
   description = "Docker image tag for backend"
   type        = string
