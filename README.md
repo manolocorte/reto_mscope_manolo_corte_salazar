@@ -91,7 +91,7 @@ reto_mscope_manolo_corte_salazar/
 | **ML Inference** | Lambda ARM + ONNX | Serverless, escalado automático |
 | **ETL** | AWS Glue | PySpark serverless, escalado automático |
 | **Logs** | CloudWatch + S3 | 30 días activo, 7 años archivo glaciar |
-| **CI/CD** | CodePipeline + CodeBuild | Blue/Green integrado, approval gates |
+| **CI/CD** | Runner + GITHUB (O GITLUB) ACTIONS| Blue/Green integrado, approval gates |
 
 ### Modelo Multi-Tenant
 
@@ -112,10 +112,7 @@ S3 Data Lake:
 
 ---
 
-## 💰 Análisis de Costos
-
-**Presupuesto:** 100.000€/año  
-**Costo Propuesto:** ~15.876€/año (16% del presupuesto)
+## **Presupuesto:** 100.000€/año  
 
 ---
 
